@@ -1,0 +1,418 @@
+[
+    {
+      "name": "CloudSync Pro",
+      "description": "CloudSync Pro is a cloud-based file synchronization and collaboration platform designed for businesses that need secure file storage, team collaboration, and automated backups.",
+      "tags": [
+        "cloud storage",
+        "collaboration",
+        "file synchronization"
+      ],
+      "productKnowledge": {
+        "overview": "CloudSync Pro allows teams to securely store, synchronize, share, and collaborate on files across desktop and mobile devices.",
+        "targetAudience": "Small businesses, distributed teams, creative agencies, and enterprise departments.",
+        "primaryUseCases": [
+          "Team file sharing",
+          "Remote collaboration",
+          "Automated file backups",
+          "Document version management"
+        ],
+        "security": "Uses AES-256 encryption for stored files and TLS encryption for data transferred between clients and servers."
+      },
+      "pricing": {
+        "currency": "USD",
+        "plans": [
+          {
+            "name": "Starter",
+            "pricePerUserPerMonth": 8,
+            "storage": "500 GB",
+            "features": [
+              "File synchronization",
+              "Basic sharing",
+              "30-day version history"
+            ]
+          },
+          {
+            "name": "Business",
+            "pricePerUserPerMonth": 15,
+            "storage": "2 TB",
+            "features": [
+              "Advanced sharing",
+              "Team administration",
+              "180-day version history",
+              "Priority support"
+            ]
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "storage": "Unlimited",
+            "features": [
+              "SSO",
+              "Advanced security controls",
+              "Audit logs",
+              "Dedicated support",
+              "Custom retention policies"
+            ]
+          }
+        ]
+      },
+      "featureComparisons": {
+        "competitors": [
+          {
+            "product": "CloudSync Pro",
+            "fileSync": true,
+            "collaboration": true,
+            "automatedBackup": true,
+            "sso": true,
+            "offlineAccess": true
+          },
+          {
+            "product": "FileBox",
+            "fileSync": true,
+            "collaboration": true,
+            "automatedBackup": false,
+            "sso": true,
+            "offlineAccess": true
+          },
+          {
+            "product": "TeamDrive",
+            "fileSync": true,
+            "collaboration": false,
+            "automatedBackup": true,
+            "sso": false,
+            "offlineAccess": true
+          }
+        ]
+      },
+      "systemCompatibility": {
+        "operatingSystems": [
+          "Windows 10+",
+          "macOS 12+",
+          "Ubuntu 22.04+",
+          "iOS 16+",
+          "Android 12+"
+        ],
+        "browsers": [
+          "Chrome",
+          "Firefox",
+          "Safari",
+          "Microsoft Edge"
+        ],
+        "architecture": [
+          "x86_64",
+          "ARM64"
+        ]
+      },
+      "integrationTips": [
+        "Use the REST API to synchronize files with internal applications.",
+        "Configure SSO through the enterprise administration console.",
+        "Use webhooks to receive notifications when files are created or modified.",
+        "Create separate team folders for projects with different access requirements."
+      ],
+      "technicalSpecs": {
+        "api": {
+          "type": "REST",
+          "version": "v2",
+          "authentication": "OAuth 2.0",
+          "format": "JSON"
+        },
+        "storage": {
+          "encryptionAtRest": "AES-256",
+          "encryptionInTransit": "TLS 1.3",
+          "redundancy": "Multi-region replication"
+        },
+        "performance": {
+          "maximumFileSize": "25 GB",
+          "concurrentConnections": 10000,
+          "apiRateLimit": "1,000 requests/minute"
+        }
+      }
+    },
+    {
+      "name": "InsightFlow Analytics",
+      "description": "InsightFlow Analytics is a business intelligence platform that combines data from multiple sources and transforms it into interactive dashboards, reports, and automated business insights.",
+      "tags": [
+        "analytics",
+        "business intelligence",
+        "data visualization"
+      ],
+      "productKnowledge": {
+        "overview": "InsightFlow Analytics enables organizations to connect databases and business applications, analyze data, and create interactive dashboards without requiring extensive programming.",
+        "targetAudience": "Business analysts, data teams, marketing departments, executives, and operations teams.",
+        "primaryUseCases": [
+          "Sales reporting",
+          "Marketing analytics",
+          "Financial dashboards",
+          "Customer analytics",
+          "Operational reporting"
+        ],
+        "dataSources": [
+          "PostgreSQL",
+          "MySQL",
+          "Microsoft SQL Server",
+          "REST APIs",
+          "CSV files",
+          "Google Sheets"
+        ]
+      },
+      "pricing": {
+        "currency": "USD",
+        "plans": [
+          {
+            "name": "Analyst",
+            "pricePerUserPerMonth": 25,
+            "features": [
+              "10 dashboards",
+              "50 GB data storage",
+              "Scheduled reports"
+            ]
+          },
+          {
+            "name": "Professional",
+            "pricePerUserPerMonth": 50,
+            "features": [
+              "Unlimited dashboards",
+              "500 GB data storage",
+              "Advanced analytics",
+              "Data alerts",
+              "API access"
+            ]
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "features": [
+              "Unlimited users",
+              "Unlimited dashboards",
+              "SSO",
+              "Data governance",
+              "Dedicated infrastructure",
+              "Premium support"
+            ]
+          }
+        ]
+      },
+      "featureComparisons": {
+        "competitors": [
+          {
+            "product": "InsightFlow Analytics",
+            "interactiveDashboards": true,
+            "dataBlending": true,
+            "automatedReports": true,
+            "predictiveAnalytics": true,
+            "embeddedAnalytics": true
+          },
+          {
+            "product": "DataVista",
+            "interactiveDashboards": true,
+            "dataBlending": true,
+            "automatedReports": true,
+            "predictiveAnalytics": false,
+            "embeddedAnalytics": true
+          },
+          {
+            "product": "MetricBoard",
+            "interactiveDashboards": true,
+            "dataBlending": false,
+            "automatedReports": true,
+            "predictiveAnalytics": false,
+            "embeddedAnalytics": false
+          }
+        ]
+      },
+      "systemCompatibility": {
+        "operatingSystems": [
+          "Windows 10+",
+          "macOS 12+",
+          "Linux"
+        ],
+        "browsers": [
+          "Chrome",
+          "Firefox",
+          "Safari",
+          "Edge"
+        ],
+        "deployment": [
+          "Cloud",
+          "Private cloud",
+          "On-premises"
+        ]
+      },
+      "integrationTips": [
+        "Connect directly to a read-only analytics database to reduce production database load.",
+        "Use scheduled data refreshes for large datasets instead of querying production systems continuously.",
+        "Use API keys for server-to-server integrations.",
+        "Embed dashboards into internal applications using the JavaScript SDK.",
+        "Create separate workspaces for development, staging, and production."
+      ],
+      "technicalSpecs": {
+        "api": {
+          "type": "REST",
+          "version": "v3",
+          "authentication": "OAuth 2.0 / API Key",
+          "format": "JSON"
+        },
+        "dataProcessing": {
+          "supportedFormats": [
+            "JSON",
+            "CSV",
+            "Parquet",
+            "XML"
+          ],
+          "maximumDatasetSize": "500 GB",
+          "refreshInterval": "5 minutes"
+        },
+        "performance": {
+          "dashboardLoadTarget": "< 2 seconds",
+          "concurrentUsers": 5000,
+          "apiRateLimit": "2,000 requests/minute"
+        }
+      }
+    },
+    {
+      "name": "SecureDesk IT",
+      "description": "SecureDesk IT is an endpoint management and remote support platform that helps IT teams monitor devices, deploy software, troubleshoot problems, and enforce security policies.",
+      "tags": [
+        "IT management",
+        "remote support",
+        "endpoint security"
+      ],
+      "productKnowledge": {
+        "overview": "SecureDesk IT provides centralized management for computers and mobile devices across an organization.",
+        "targetAudience": "IT departments, managed service providers, help desks, and enterprise system administrators.",
+        "primaryUseCases": [
+          "Remote technical support",
+          "Software deployment",
+          "Device monitoring",
+          "Patch management",
+          "Security policy enforcement"
+        ],
+        "supportedDevices": [
+          "Desktop computers",
+          "Laptops",
+          "Servers",
+          "Mobile devices"
+        ]
+      },
+      "pricing": {
+        "currency": "USD",
+        "plans": [
+          {
+            "name": "IT Essentials",
+            "pricePerDevicePerMonth": 5,
+            "features": [
+              "Device monitoring",
+              "Remote desktop",
+              "Basic reporting"
+            ]
+          },
+          {
+            "name": "IT Professional",
+            "pricePerDevicePerMonth": 9,
+            "features": [
+              "Patch management",
+              "Software deployment",
+              "Automated alerts",
+              "Security policies"
+            ]
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "features": [
+              "Unlimited technicians",
+              "Advanced automation",
+              "SSO",
+              "SIEM integrations",
+              "Custom reporting",
+              "24/7 support"
+            ]
+          }
+        ]
+      },
+      "featureComparisons": {
+        "competitors": [
+          {
+            "product": "SecureDesk IT",
+            "remoteDesktop": true,
+            "patchManagement": true,
+            "softwareDeployment": true,
+            "deviceMonitoring": true,
+            "automation": true
+          },
+          {
+            "product": "RemoteOps",
+            "remoteDesktop": true,
+            "patchManagement": true,
+            "softwareDeployment": false,
+            "deviceMonitoring": true,
+            "automation": true
+          },
+          {
+            "product": "AdminControl",
+            "remoteDesktop": false,
+            "patchManagement": true,
+            "softwareDeployment": true,
+            "deviceMonitoring": true,
+            "automation": false
+          }
+        ]
+      },
+      "systemCompatibility": {
+        "operatingSystems": [
+          "Windows 10+",
+          "Windows Server 2019+",
+          "macOS 12+",
+          "Ubuntu 20.04+",
+          "iOS 16+",
+          "Android 11+"
+        ],
+        "architectures": [
+          "x86_64",
+          "ARM64"
+        ],
+        "browsers": [
+          "Chrome",
+          "Firefox",
+          "Safari",
+          "Edge"
+        ]
+      },
+      "integrationTips": [
+        "Deploy the endpoint agent using your organization's existing device management system.",
+        "Integrate authentication with Active Directory or an SSO provider.",
+        "Use webhooks to send security alerts to your ticketing system.",
+        "Connect SIEM software to the audit-log API for centralized monitoring.",
+        "Create automated policies for critical operating system patches."
+      ],
+      "technicalSpecs": {
+        "api": {
+          "type": "REST",
+          "version": "v1",
+          "authentication": "OAuth 2.0",
+          "format": "JSON"
+        },
+        "endpointAgent": {
+          "averageMemoryUsage": "75 MB",
+          "averageCpuUsage": "< 2%",
+          "communicationProtocol": "HTTPS/WebSocket",
+          "heartbeatInterval": "60 seconds"
+        },
+        "security": {
+          "encryption": "TLS 1.3",
+          "authentication": [
+            "OAuth 2.0",
+            "SAML 2.0",
+            "API Keys"
+          ],
+          "auditLogging": true,
+          "roleBasedAccess": true
+        },
+        "performance": {
+          "maximumManagedDevices": 100000,
+          "concurrentRemoteSessions": 1000,
+          "apiRateLimit": "1,500 requests/minute"
+        }
+      }
+    }
+  ]
